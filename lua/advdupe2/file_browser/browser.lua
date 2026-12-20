@@ -698,7 +698,7 @@ return function(FileBrowser)
 
 		local DescParent = Prompt:Add("Panel")
 			DescParent:Dock(TOP)
-			DescParent:DockMargin(0, 4, 0, 0)
+			DescParent:DockMargin(4, 4, 4, 4)
 			DescParent:SetSize(20, 32)
 			DescParent:SetPaintBackgroundEnabled(false)
 			DescParent:SetZPos(10000)
