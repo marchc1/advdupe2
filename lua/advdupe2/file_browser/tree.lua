@@ -602,7 +602,7 @@ return function(FileBrowser)
 					local TextX, TextY = GetTextPosition(Settings, NX, NY, NW, NH)
 
 					-- Paint background
-					local TextColor = self:PaintNodeBackground(Skin, Node, IsHovered, IsDepressed, NX, NY, NW, NH)
+					local TextColor = self:PaintNodeBackground(Skin, Node, IsHovered, IsDepressed and not IsExpanderDepressed, 0, NY, Width, NH)
 
 					-- Paint expander
 					if Node:IsFolder() and Node:Count() > 0 then
